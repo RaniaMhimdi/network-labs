@@ -1,0 +1,65 @@
+# Tor state file last generated on 2026-12-22 17:38:43 local time
+# Other times below are in UTC
+# You *do not* need to edit this file.
+
+CircuitBuildTimeBin 225 1
+CircuitBuildTimeBin 285 1
+CircuitBuildTimeBin 295 3
+CircuitBuildTimeBin 305 3
+CircuitBuildTimeBin 315 3
+CircuitBuildTimeBin 325 4
+CircuitBuildTimeBin 335 4
+CircuitBuildTimeBin 345 2
+CircuitBuildTimeBin 355 3
+CircuitBuildTimeBin 365 3
+CircuitBuildTimeBin 375 1
+CircuitBuildTimeBin 385 1
+CircuitBuildTimeBin 395 1
+CircuitBuildTimeBin 405 5
+CircuitBuildTimeBin 415 2
+CircuitBuildTimeBin 425 2
+CircuitBuildTimeBin 435 2
+CircuitBuildTimeBin 445 1
+CircuitBuildTimeBin 455 1
+CircuitBuildTimeBin 465 2
+CircuitBuildTimeBin 475 3
+CircuitBuildTimeBin 485 3
+CircuitBuildTimeBin 495 1
+CircuitBuildTimeBin 505 3
+CircuitBuildTimeBin 555 2
+CircuitBuildTimeBin 565 3
+CircuitBuildTimeBin 585 1
+CircuitBuildTimeBin 605 1
+CircuitBuildTimeBin 625 2
+CircuitBuildTimeBin 805 2
+CircuitBuildTimeBin 1035 1
+CircuitBuildTimeBin 1585 1
+CircuitBuildTimeBin 1745 1
+CircuitBuildTimeBin 1835 1
+CircuitBuildTimeBin 2205 1
+CircuitBuildTimeBin 2285 1
+Dormant 0
+Guard in=default rsa_id=3BDF12EB56151813CC3270C4332A307BBD276629 nickname=NTH63R1 sampled_on=2026-12-13T10:40:58 sampled_idx=0 sampled_by=0.4.9.18 listed=1 confirmed_on=2026-12-17T19:12:25 confirmed_idx=0 pb_use_attempts=12.000000 pb_use_successes=12.000000 pb_circ_attempts=28.000000 pb_circ_successes=28.000000 pb_successful_circuits_closed=28.000000 pb_timeouts=1.000000
+Guard in=default rsa_id=A41DCADBD817F6D488F1C763DEFA6BC050C4A27E nickname=keller sampled_on=2026-12-18T08:28:53 sampled_idx=1 sampled_by=0.4.9.18 listed=1 confirmed_on=2026-12-14T23:52:18 confirmed_idx=1 pb_use_attempts=10.000000 pb_use_successes=10.000000 pb_circ_attempts=26.000000 pb_circ_successes=25.000000 pb_successful_circuits_closed=25.000000 pb_timeouts=1.000000
+Guard in=default rsa_id=67BE9A0658EF0106FCCB98FF1C68D6AAFFFC3CA9 nickname=ChocolateBit sampled_on=2026-12-21T17:40:48 sampled_idx=2 sampled_by=0.4.9.18 listed=1 confirmed_on=2026-12-12T03:35:13 confirmed_idx=2
+Guard in=default rsa_id=19449443635E7A87E6229F311D0ECEDA867BF240 nickname=prsv sampled_on=2026-12-15T15:10:26 sampled_idx=3 sampled_by=0.4.9.18 listed=1
+Guard in=default rsa_id=AA7177B731FBB82CFF18CB7764C696FCF05FDFB7 nickname=zcc05 sampled_on=2026-12-21T08:38:31 sampled_idx=4 sampled_by=0.4.9.18 listed=1
+Guard in=default rsa_id=9AB93B5422149E5DFF4BE6A3814E2F6D9648DB6A nickname=atomcats1 sampled_on=2026-12-16T02:09:25 sampled_idx=5 sampled_by=0.4.9.18 listed=1
+Guard in=default rsa_id=78C82059D7AD3CF5EAA716F14132F6662C7C355E nickname=server69 sampled_on=2026-12-16T15:24:49 sampled_idx=6 sampled_by=0.4.9.18 listed=1
+Guard in=default rsa_id=06F3E28948A3C6E2BA8B0C7D109C7BFC12D69DC5 nickname=Oberwallis sampled_on=2026-12-18T18:26:38 sampled_idx=7 sampled_by=0.4.9.18 listed=1
+Guard in=default rsa_id=ADDDFFC9FD0E9CB7E7F62771B232878CCFEDC588 nickname=WodnerPie sampled_on=2026-12-12T18:12:41 sampled_idx=8 sampled_by=0.4.9.18 listed=1
+Guard in=default rsa_id=1358755B9A936166BDBFE0C03A91AD09B713E365 nickname=SellNeverSold sampled_on=2026-12-16T13:34:33 sampled_idx=9 sampled_by=0.4.9.18 listed=1
+Guard in=default rsa_id=5783B5EDC8F4E84FA04E6E5E249A03F271BB35C3 nickname=cupcake sampled_on=2026-12-12T11:44:30 sampled_idx=10 sampled_by=0.4.9.18 listed=1
+Guard in=default rsa_id=8A75BF180D2106B9CF0E2E09352AF04C5BA38C71 nickname=TriplebitMN3D sampled_on=2026-12-20T08:39:29 sampled_idx=11 sampled_by=0.4.9.18 listed=1
+Guard in=default rsa_id=4BFD21088FF6FC63D452031F9BBF33AFEB1AD9AE nickname=RelayUli sampled_on=2026-12-17T13:11:21 sampled_idx=12 sampled_by=0.4.9.18 listed=1
+Guard in=default rsa_id=8D8D3EAE929E723126B83AF541AB9BF889E2071E nickname=QuakeANARKI sampled_on=2026-12-16T14:37:31 sampled_idx=13 sampled_by=0.4.9.18 listed=1
+Guard in=default rsa_id=08F8D8A3FD335C0E4EA2F1F2B9F98425E3B4D33C nickname=PayaRelay01 sampled_on=2026-12-16T23:57:59 sampled_idx=14 sampled_by=0.4.9.18 listed=1
+Guard in=default rsa_id=93EFD5A27403A87E448B5E0D8C27329FD6E6829E nickname=ForPrivacyNET sampled_on=2026-12-14T19:20:36 sampled_idx=15 sampled_by=0.4.9.18 listed=1
+Guard in=default rsa_id=39130398A173638285D216A95B3D64AE0B3FF750 nickname=tr35 sampled_on=2026-12-19T11:40:23 sampled_idx=16 sampled_by=0.4.9.18 listed=1
+Guard in=default rsa_id=D4D65BBF65FC0126FCD21473E52918BD5B3D4C61 nickname=lazyriver sampled_on=2026-12-12T09:32:46 sampled_idx=17 sampled_by=0.4.9.18 listed=1
+Guard in=default rsa_id=4FC0948B6CC80BE20E24107361984AC846A550A0 nickname=prsv sampled_on=2026-12-17T08:12:13 sampled_idx=18 sampled_by=0.4.9.18 listed=1
+Guard in=default rsa_id=8929AF5554BE622DE3FE34812C03D65FE7D5D0F1 nickname=NTH47R1 sampled_on=2026-12-14T08:27:33 sampled_idx=19 sampled_by=0.4.9.18 listed=1
+LastWritten 2026-12-22 16:38:43
+MinutesSinceUserActivity 4
+TorVersion Tor 0.4.9.18 (git-5c3821948ec0b73c)
+TotalBuildTimes 72
