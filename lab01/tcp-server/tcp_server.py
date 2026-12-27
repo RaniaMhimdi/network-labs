@@ -21,7 +21,7 @@ def handle_client(client_socket):
             if not message:
                 break
 
-            # Check line termination
+           
             if not message.endswith(b"\n"):
                 break
 
